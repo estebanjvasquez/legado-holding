@@ -10,7 +10,8 @@ const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, 
 const linkify = (s) =>
   esc(s)
     .replace(/\b([\w.+-]+@[\w-]+\.[\w.-]*\w)\b/g, '<a href="mailto:$1">$1</a>')
-    .replace(/\b((?:https?:\/\/)?www\.legadoholding\.com[\w/.-]*)/g, (m) => `<a href="${m.startsWith("http") ? m : "https://" + m}">${m}</a>`);
+    .replace(/\b((?:https?:\/\/)?www\.legadoholding\.com[\w/.-]*)/g, (m) => `<a href="${m.startsWith("http") ? m : "https://" + m}">${m}</a>`)
+    .replace(/\+1 (\d{3}) (\d{3}) (\d{4})/g, (m, a, b, c) => `<a href="tel:+1${a}${b}${c}">${m}</a>`);
 
 function toHTML(txt) {
   const lines = txt.replace(/\r/g, "").split("\n");

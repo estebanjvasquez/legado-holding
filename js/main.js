@@ -324,6 +324,10 @@ const LANG = {
   footer_privacy: ["Política de privacidad", "Privacy policy"],
   footer_support: ["Soporte", "Support"],
   footer_rights: ["Todos los derechos reservados.", "All rights reserved."],
+  footer_help: [
+    "¿Tienes dificultad para usar este sitio? Te ayudamos a completar tu compra:",
+    "Having trouble using this site? We can help you complete your purchase:",
+  ],
   footer_address: [
     "Legado Holding · 2470 S Dairy Ashford Rd # 1013, Houston, TX 77077, EE. UU.",
     "Legado Holding · 2470 S Dairy Ashford Rd # 1013, Houston, TX 77077, USA",

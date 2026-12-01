@@ -2853,3 +2853,35 @@ textarea:focus-visible,
 .chat-bubble .service-card .service-price,
 .btn-add-family { color: var(--gold-text); }
 .toast.error { background: #b91c1c; }
+
+/* =============================================================================
+   WCAG 2.2 (2026-12-01)
+   - 2.4.11 Foco no oculto: al navegar con Tab, el elemento enfocado no queda
+     debajo de la barra fija (68px) ni del botón flotante / banner de cookies.
+   - 2.5.8 Tamaño del objetivo: botones de cerrar ≥ 24×24 px (se usa 44).
+   ============================================================================= */
+html {
+    scroll-padding-top: 84px;
+    scroll-padding-bottom: 96px;
+}
+.chat-close-btn,
+.wizard-close-btn,
+.plan-details-close,
+.stripe-modal-close {
+    min-width: 44px;
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+.checkbox-row input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    margin-top: 1px;
+}
+.footer-bottom a {
+    color: inherit;
+    text-decoration: underline;
+    display: inline-block;
+    min-height: 24px;
+}
